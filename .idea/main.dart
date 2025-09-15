@@ -1,19 +1,17 @@
-// Problem 1: Student class
+// Problem 1:
 class Student {
   String name;
   int roll;
 
-  // Constructor
   Student(this.name, this.roll);
 
-  // Method to display student info
   void displayInfo() {
     print("Student Name: $name");
     print("Roll Number: $roll");
   }
 }
 
-// Problem 2: Inheritance (Person -> Teacher)
+// Problem 2:
 class Person {
   String name;
 
@@ -31,19 +29,17 @@ class Teacher extends Person {
   }
 }
 
-// Problem 3: Abstraction (Shape -> Circle)
+// Problem 3:
 abstract class Shape {
-  double? _area; // private property with getter & setter
+  double? _area;
 
-  // Abstract method
   void area();
 
-  // Setter
+
   void setArea(double area) {
     _area = area;
   }
 
-  // Getter
   double getArea() {
     return _area!;
   }
@@ -63,17 +59,17 @@ class Circle extends Shape {
 
 void main() {
   // Problem 1
-  print("----- Student Info -----");
+  print("Student Info");
   Student s1 = Student("Shafiul Bashar", 101);
   s1.displayInfo();
 
   // Problem 2
-  print("\n----- Teacher Info -----");
+  print("\nTeacher Info");
   Teacher t1 = Teacher("Hridoy", "Computer Science");
   t1.displayInfo();
 
   // Problem 3
-  print("\n----- Circle Area -----");
+  print("\nCircle Area");
   Circle c1 = Circle(7);
   c1.area(); // calculate area
   print("Area of Circle: ${c1.getArea()}");
